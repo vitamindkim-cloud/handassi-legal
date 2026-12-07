@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>툭노트 개인정보처리방침</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500&display=swap">
+<style>
+  /* 툭노트 앱과 같은 팔레트(먹색 바탕 + 머스터드 노랑 하나) */
+  :root{--ground:#161615;--surface:#1F1F1D;--ink:#ECE8D6;--soft:#A9A493;--faint:#7D7969;
+        --accent:#E9C46A;--rule:#2E2D29;}
+  @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){
+    --ground:#FAF8F4;--surface:#FFFFFF;--ink:#2B2A26;--soft:#6B675C;--faint:#9A9584;
+    --accent:#B88A1E;--rule:#E8E3D6;}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--ink);
+       font-family:"Noto Sans KR",system-ui,-apple-system,sans-serif;font-size:16px;line-height:1.85;
+       -webkit-text-size-adjust:100%}
+  .wrap{max-width:42rem;margin:0 auto;padding:0 1.25rem 5rem}
+  header{padding:3.5rem 0 1.5rem}
+  h1{font-family:"Noto Serif KR",serif;font-weight:700;font-size:clamp(1.9rem,6vw,2.4rem);margin:0 0 .4rem;color:var(--accent)}
+  .tagline{color:var(--soft);margin:0}
+  .stamp{display:inline-block;margin-top:1.1rem;padding:.35rem .85rem;border:1px solid var(--rule);
+         border-radius:999px;font-size:.8125rem;color:var(--soft)}
+  .stamp b{color:var(--ink);font-weight:500}
+  nav{position:sticky;top:0;z-index:5;display:flex;gap:.5rem;padding:.75rem 0;
+      background:color-mix(in srgb,var(--ground) 92%,transparent);backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--rule)}
+  nav a{padding:.4rem .9rem;border-radius:10px;font-size:.875rem;font-weight:500;text-decoration:none;color:var(--soft)}
+  nav a:hover{color:var(--ink);background:var(--surface)}
+  .doc{padding-top:3rem;scroll-margin-top:4.5rem}
+  .doc>h2{font-family:"Noto Serif KR",serif;font-weight:500;font-size:1.5rem;margin:0 0 .75rem}
+  .lead{color:var(--soft);margin:0;font-size:.9375rem}
+  .arts{display:flex;flex-direction:column;gap:.75rem;margin-top:1.75rem}
+  .art{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.1rem 1.25rem}
+  .art h3{margin:0 0 .5rem;font-size:1rem;font-weight:500}
+  .art p,.art li{margin:0;font-size:.9375rem;color:var(--soft)}
+  .art p+p{margin-top:.5rem}
+  .art ul{margin:.25rem 0 0;padding-left:1.2rem}
+  .art b{color:var(--ink);font-weight:500}
+  .art.key{border-color:color-mix(in srgb,var(--accent) 45%,transparent);
+           background:color-mix(in srgb,var(--accent) 8%,var(--surface))}
+  .art.key h3{color:var(--accent)}
+  table{width:100%;border-collapse:collapse;margin-top:.5rem;font-size:.875rem;color:var(--soft)}
+  th,td{text-align:left;vertical-align:top;padding:.45rem .4rem;border-top:1px solid var(--rule)}
+  th{color:var(--ink);font-weight:500;white-space:nowrap}
+  a{color:var(--accent)}
+  footer{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);color:var(--faint);font-size:.875rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>툭노트</h1>
+    <p class="tagline">개인정보처리방침 · Privacy Policy</p>
+    <div class="stamp">시행일 · Effective <b>2026-12-07</b></div>
+  </header>
+
+  <nav>
+    <a href="#ko">한국어</a>
+    <a href="#en">English</a>
+  </nav>
+
+  <section class="doc" id="ko">
+    <h2>개인정보처리방침</h2>
+    <p class="lead">툭노트는 회원가입·로그인이 없습니다. 넣은 메모·링크·사진은 휴대폰에만 저장되고, 「AI 정리」를 직접 누를 때만 정리할 내용이 AI로 전송됩니다.</p>
+    <div class="arts">
+      <div class="art key">
+        <h3>한눈에 보기</h3>
+        <ul>
+          <li>이름·이메일·전화번호 같은 개인정보를 받지 않습니다.</li>
+          <li>메모·링크·사진·코멘트·정리본은 <b>휴대폰 안에만</b> 저장됩니다. 운영자 서버에 보관하지 않습니다.</li>
+          <li><b>AI 정리를 누를 때만</b> 그 폴더의 내용이 AI(Anthropic)로 전송되고, 정리에만 쓰입니다.</li>
+          <li>구독은 RevenueCat, 무료 정리용 광고는 Google AdMob을 씁니다. 둘 다 이름 대신 무작위로 만든 익명 아이디만 씁니다.</li>
+        </ul>
+      </div>
+
+      <div class="art">
+        <h3>1. 휴대폰 안에만 저장되는 정보</h3>
+        <p>직접 넣은 메모, 링크와 그 페이지에서 가져온 제목·본문, 가져온 사진의 사본과 사진 속 글자, 코멘트, 질문에 쓴 답, 폴더, AI 정리본, 설정. 이 정보는 운영자를 포함해 누구에게도 전송되지 않습니다(아래 3번 AI 정리를 누른 경우만 예외). 앱을 지우면 함께 지워지며, 운영자는 복구해 드릴 수 없습니다. 설정의 백업 내보내기로 직접 파일을 만들어 보관할 수 있습니다.</p>
+        <p>사진 속 글자 읽기와 말로 메모하기(받아쓰기)는 휴대폰 안에서만 처리합니다. 녹음 파일은 저장하지 않습니다.</p>
+      </div>
+
+      <div class="art">
+        <h3>2. 휴대폰 권한</h3>
+        <ul>
+          <li><b>사진:</b> 새로 찍은 캡처를 가져오고, 직접 고른 사진을 넣는 데 씁니다. 정리하며 「비우기」 한 사진은 처음 한 번 동의를 받은 뒤 사진첩 원본도 지웁니다.</li>
+          <li><b>마이크·음성 인식:</b> 말로 메모할 때만 씁니다. 휴대폰 안에서 글자로 바꾸며 서버로 보내지 않습니다.</li>
+          <li>권한은 휴대폰 설정에서 언제든 끌 수 있으며, 꺼도 나머지 기능은 쓸 수 있습니다.</li>
+        </ul>
+      </div>
+
+      <div class="art">
+        <h3>3. AI 정리 (직접 누를 때만)</h3>
+        <p>「AI 정리」 또는 「내 원칙 찾기」를 누르면 그 폴더의 글(메모, 링크 본문, 사진 속 글자, 코멘트, 질문 답)과 글자가 거의 없는 사진 최대 8장(긴 변 1024px로 줄임)이 운영자의 중계 서버(Cloudflare)를 거쳐 Anthropic의 AI로 전송됩니다. 결과(정리본)는 휴대폰에 저장됩니다.</p>
+        <p>중계 서버는 보낸 내용을 저장하지 않습니다. 이용 횟수를 세기 위해 <b>익명 아이디와 횟수</b>만 최대 40일, 광고 없이 쓴 무료 정리 표시는 2일, 광고 시청 확인 코드는 1시간 보관한 뒤 자동으로 지웁니다.</p>
+        <p>Anthropic은 API로 받은 내용을 AI 학습에 쓰지 않으며, 자체 정책에 따라 일정 기간 보관 후 삭제합니다(<a href="https://www.anthropic.com/legal/privacy">Anthropic 개인정보처리방침</a>). 다른 사람의 개인정보나 민감한 정보가 담긴 자료는 정리하지 않는 것을 권합니다.</p>
+      </div>
+
+      <div class="art">
+        <h3>4. 링크 내용 가져오기</h3>
+        <p>링크를 넣으면 제목과 본문을 가져오기 위해 휴대폰이 그 웹페이지에 직접 접속합니다. 이때 해당 사이트는 일반 방문처럼 IP 주소 등 접속 정보를 받을 수 있습니다. 운영자 서버는 거치지 않습니다.</p>
+      </div>
+
+      <div class="art">
+        <h3>5. 구독 (RevenueCat)</h3>
+        <p>구독 결제는 Apple App Store 또는 Google Play가 처리하며, 운영자는 카드 정보를 받지 않습니다. 구독 상태 확인을 위해 RevenueCat에 익명 아이디, 구매 내역(상품·시각·갱신 상태), 기기·운영체제 정보, 국가, IP 주소가 전송됩니다. 중계 서버는 AI 정리 때 이 익명 아이디로 구독 여부만 확인합니다.</p>
+      </div>
+
+      <div class="art">
+        <h3>6. 광고 (Google AdMob)</h3>
+        <p>구독하지 않은 분이 「광고 보고 정리하기」를 누를 때만 보상형 광고를 보여 줍니다. 맞춤형 광고가 아닌 비맞춤 광고만 요청하며, 아이폰에서는 '앱 추적 허용' 창을 띄우지 않고 광고 식별자(IDFA)를 쓰지 않습니다.</p>
+        <p>광고를 보여 주는 과정에서 Google이 IP 주소, 기기·운영체제 정보, 안드로이드 광고 ID를 광고 전달·부정 이용 방지·효과 측정에 처리할 수 있습니다(<a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>). 광고를 끝까지 봤는지 확인하기 위해 Google이 운영자의 중계 서버로 익명 아이디와 1회용 확인 코드를 보냅니다.</p>
+      </div>
+
+      <div class="art">
+        <h3>7. 국외 이전</h3>
+        <p>위 기능을 위해 아래와 같이 개인정보가 국외로 전송됩니다. 원하지 않으시면 AI 정리·구독·광고 보기를 쓰지 않으시면 되고, 그래도 저장·정리 기능은 쓸 수 있습니다.</p>
+        <table>
+          <tr><th>받는 곳 (나라)</th><td>항목 · 목적 · 시기와 방법 · 보관</td></tr>
+          <tr><th>Anthropic, PBC (미국)</th><td>3번의 정리할 내용 · AI 정리 · AI 정리를 누를 때 인터넷으로 · Anthropic 정책에 따름</td></tr>
+          <tr><th>Cloudflare, Inc. (미국 등 전 세계 서버)</th><td>정리할 내용(전달만), 익명 아이디, 이용 횟수, IP 주소 · 중계와 횟수 확인 · AI 정리를 누를 때 인터넷으로 · 3번에 적은 기간</td></tr>
+          <tr><th>RevenueCat, Inc. (미국)</th><td>5번의 항목 · 구독 확인 · 앱 실행·구매 때 인터넷으로 · 구독 기록은 관련 법령과 RevenueCat 정책에 따름</td></tr>
+          <tr><th>Google LLC (미국)</th><td>6번의 항목 · 광고 표시와 시청 확인 · 광고를 볼 때 인터넷으로 · Google 정책에 따름</td></tr>
+        </table>
+      </div>
+
+      <div class="art">
+        <h3>8. 삭제와 권리</h3>
+        <p>휴대폰에 있는 정보는 앱 안에서 지우거나 앱을 삭제하면 지워집니다. 중계 서버의 익명 이용 기록은 위 기간이 지나면 자동으로 지워집니다. 열람·정정·삭제·처리 정지를 원하시면 아래 메일로 알려 주세요. 익명 아이디만 있어 본인 확인에 필요한 정보를 여쭐 수 있습니다.</p>
+      </div>
+
+      <div class="art">
+        <h3>9. 아동</h3>
+        <p>만 14세 미만 아동을 대상으로 한 앱이 아니며, 아동의 개인정보를 일부러 수집하지 않습니다.</p>
+      </div>
+
+      <div class="art">
+        <h3>10. 방침 변경</h3>
+        <p>이 방침이 바뀌면 시행 전에 이 페이지와 앱 업데이트 안내로 알립니다. 2026-12-07: 처음 시행.</p>
+      </div>
+
+      <div class="art">
+        <h3>11. 개인정보 보호책임자 · 문의</h3>
+        <p>한다씨(Handassi) 대표 김민지 · <a href="mailto:vitamind.kim@gmail.com">vitamind.kim@gmail.com</a></p>
+        <p>문의 메일을 보내 주시면 이메일 주소와 메일 내용을 답변에만 쓰고, 처리가 끝나면 지체 없이 삭제합니다(법령상 보관이 필요하면 그 기간 동안 보관). 이 메일은 Google의 메일 서비스로 처리됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc" id="en">
+    <h2>Privacy Policy</h2>
+    <p class="lead">Tuknote has no account or login. Your notes, links and photos stay on your phone. Content is sent to an AI only when you tap “AI summary” yourself.</p>
+    <div class="arts">
+      <div class="art key">
+        <h3>At a glance</h3>
+        <ul>
+          <li>We never ask for your name, email or phone number.</li>
+          <li>Notes, links, photos, comments and summaries are stored <b>only on your phone</b>, not on our servers.</li>
+          <li><b>Only when you tap AI summary</b>, that folder's content is sent to an AI (Anthropic) and used only to make the summary.</li>
+          <li>Subscriptions use RevenueCat and free summaries use Google AdMob ads. Both use only a random anonymous ID.</li>
+        </ul>
+      </div>
+      <div class="art">
+        <h3>1. Stored only on your phone</h3>
+        <p>Your notes, links with the title and text fetched from the page, copies of imported photos and the text in them, comments, answers, folders, AI summaries and settings. None of this is sent to anyone, including us, except as described in section 3. Deleting the app deletes it, and we cannot recover it. You can export a backup file yourself from Settings. Reading text in photos and voice dictation run on your phone; recordings are not saved.</p>
+      </div>
+      <div class="art">
+        <h3>2. Permissions</h3>
+        <p><b>Photos:</b> to import new screenshots and photos you pick. Photos you clear while sorting are also deleted from your photo library, after asking you once. <b>Microphone and speech recognition:</b> only for voice notes, processed on your phone. You can turn permissions off anytime in your phone settings.</p>
+      </div>
+      <div class="art">
+        <h3>3. AI summary (only when you tap it)</h3>
+        <p>When you tap “AI summary” or “Find my principles”, the folder's text (notes, link text, text from photos, comments, answers) and up to 8 photos with little text (resized to 1024px) are sent through our relay server (Cloudflare) to Anthropic's AI. The result is saved on your phone. The relay server does not store the content. It keeps only an <b>anonymous ID and usage count</b> for up to 40 days, a free-use mark for 2 days, and an ad confirmation code for 1 hour, then deletes them automatically. Anthropic does not use API content to train its models and deletes it after a period under its own policy (<a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>).</p>
+      </div>
+      <div class="art">
+        <h3>4. Fetching links</h3>
+        <p>When you add a link, your phone visits that web page directly to get its title and text. The site may receive connection information such as your IP address, as with any visit. Our server is not involved.</p>
+      </div>
+      <div class="art">
+        <h3>5. Subscriptions (RevenueCat)</h3>
+        <p>Payments are handled by the Apple App Store or Google Play; we never receive card details. To check your subscription, RevenueCat receives your anonymous ID, purchase history, device and OS information, country and IP address.</p>
+      </div>
+      <div class="art">
+        <h3>6. Ads (Google AdMob)</h3>
+        <p>Rewarded ads are shown only when a non-subscriber taps “Watch an ad to summarize”. We request non-personalized ads only. On iPhone we do not show the App Tracking Transparency prompt or use the advertising identifier (IDFA). Google may process your IP address, device and OS information and Android advertising ID to deliver ads, prevent fraud and measure ads. To confirm you watched the ad, Google sends our relay server your anonymous ID and a one-time code.</p>
+      </div>
+      <div class="art">
+        <h3>7. International transfers</h3>
+        <p>Anthropic, PBC (USA): content in section 3, for AI summaries. Cloudflare, Inc. (USA and servers worldwide): relayed content, anonymous ID, usage count and IP address. RevenueCat, Inc. (USA): items in section 5. Google LLC (USA): items in section 6. Data is sent over the internet when you use each feature. If you do not want this, do not use AI summaries, subscriptions or ads; saving and sorting still work.</p>
+      </div>
+      <div class="art">
+        <h3>8. Deletion and your rights</h3>
+        <p>Delete content in the app or delete the app. Anonymous usage records on our server are deleted automatically after the periods above. For access, correction, deletion or objection, email us below.</p>
+      </div>
+      <div class="art">
+        <h3>9. Children</h3>
+        <p>Tuknote is not directed to children under 14 and we do not knowingly collect their personal data.</p>
+      </div>
+      <div class="art">
+        <h3>10. Changes</h3>
+        <p>Changes will be posted on this page and in app update notes before they take effect. 2026-12-07: first version.</p>
+      </div>
+      <div class="art">
+        <h3>11. Contact</h3>
+        <p>Handassi, Minji Kim (privacy officer) · <a href="mailto:vitamind.kim@gmail.com">vitamind.kim@gmail.com</a></p>
+        <p>If you email us, we use your email address and message only to reply and delete them once done, unless the law requires us to keep them. Email is handled through Google's mail service.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>툭노트 · <a href="terms/">이용약관</a> · <a href="../">약관 모음으로</a> · <a href="mailto:vitamind.kim@gmail.com">vitamind.kim@gmail.com</a></footer>
+</div>
+</body>
+</html>
